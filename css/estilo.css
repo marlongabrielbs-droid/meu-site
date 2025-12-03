@@ -1,0 +1,137 @@
+*{
+
+margin:0;
+padding:0;
+
+}
+body {
+    font-size:1em;
+    font-family:"Trebuchet MS",Helvetica,
+    sans-serif;
+    background:#524963;
+}
+#area-cabecalho{
+    background-color:#181714;
+    padding:15px;
+    text-align:center;
+}
+#area-logo,#area-menu{color: rgb(255, 255, 255);
+    padding: 10px;
+}
+#area-principal{
+    width: 690px;
+    margin: auto;
+    padding: 15px;
+}
+#area-postagens{
+    width: 620px;
+    float: left;
+}
+#area-lateral{
+    width: 240px;
+    float: right;
+}
+.postagem{
+    text-align: center; 
+    padding: 20px;
+    margin-bottom: 20px;
+    background: white;
+    border: 10px;
+    width: 620px;
+}
+.conteudo-lateral{
+    background: white;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+.postagens-lateral{
+    font: 0.8em;
+    padding: 5px;
+    border-bottom: 1pxdotted#CCC;
+}
+#rodape{
+    clear: both;
+    text-align: center;
+    padding: 15px;
+    background: #CCC;
+}
+a {
+    text-decoration: none;
+}
+a:link,a:visited{
+    color:#f5f5f5
+}
+a:hover{
+    text-decoration: underline;
+}
+#area-cabecalho a:link,#area-cabecacho a:visited{
+    color: #fff;
+    padding: 8px 12px;
+}
+#area-cabecalho a:hover{
+    color:#3b213d ;
+    background:#fff;
+    text-decoration: none;
+}
+
+h1{
+    color: #66326b;
+    font-size: 2.5em;
+}
+
+h2{
+    color: #7d3f80;
+}
+h3 {
+    color: #565656;
+    background: #ccc;
+    padding: 5px;
+}
+.branco{
+    color: white;
+}
+.data-postagem{
+    font-size:0.8em;
+    border-bottom: 1px solid #f4f4f4;
+    padding-bottom:10px ;
+    margin-bottom: 10px;
+    display: block;
+}
+form { 
+  max-width: 600px; 
+  margin: 0 auto; 
+  text-align: left; 
+} 
+ 
+input, textarea { 
+  width: 100%; 
+  padding: 10px; 
+  margin-top: 5px; 
+  margin-bottom: 15px; 
+  border: 1px solid #9182ad; 
+  border-radius: 5px; 
+} 
+ 
+button[type="submit"] { 
+  background-color: #9182ad; 
+  color: rgb(110, 96, 129); 
+  border: none; 
+  padding: 10px 20px; 
+  font-size: 16px; 
+  border-radius: 5px; 
+  cursor: pointer; 
+} 
+ 
+button[type="submit"]:hover { 
+  background-color: #9182ad; 
+}
+
+
+
+
+
+
+
+
+
+
